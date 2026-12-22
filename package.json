@@ -88,6 +88,7 @@
   },
   "resolutions": {
     "css-what": "^8.1.0",
+    "parse5@npm:^7.0.0": "^8.1.1",
     "minimatch@npm:3.1.5": "^11.0.3",
     "serialize-javascript@npm:^6.0.0": "^7.1.4",
     "serialize-javascript@npm:^6.0.1": "^7.1.4",
